@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Politique de Confidentialité - CycloWeather</title>
+    <style>
+        body { font-family: sans-serif; line-height: 1.6; padding: 20px; max-width: 800px; margin: auto; }
+        h3 { margin-top: 30px; }
+    </style>
+</head>
+<body>
+<h2>Politique de Confidentialité pour CycloWeather</h2>
+<p><strong>Date d'entrée en vigueur :</strong> 25 Juillet 2024</p>
+
+<p>Merci d'utiliser CycloWeather ! Le respect de votre vie privée est notre priorité. Cette politique de confidentialité explique quelles données nous collectons, pourquoi nous les collectons et comment nous les utilisons.</p>
+
+<h3>1. Données Collectées</h3>
+<p>CycloWeather a été conçu pour collecter le minimum de données nécessaires à son fonctionnement. Voici les informations que l'application utilise :</p>
+<ul>
+    <li><strong>Données de localisation (GPS) :</strong> Nous collectons votre position géographique précise (<code>ACCESS_FINE_LOCATION</code>) lorsque vous utilisez l'application. Si vous activez le widget, l'application collecte également votre position en arrière-plan (<code>ACCESS_BACKGROUND_LOCATION</code>).</li>
+    <li><strong>Clé d'API OpenWeatherMap :</strong> L'application vous demande de fournir votre propre clé d'API du service OpenWeatherMap.</li>
+</ul>
+
+<h3>2. Comment nous utilisons vos données</h3>
+<p>Nous utilisons ces données exclusivement pour les fonctionnalités essentielles de l'application :</p>
+<ul>
+    <li><strong>Données de localisation :</strong>
+        <ul>
+            <li>Pour interroger les services tiers et obtenir les conditions météorologiques actuelles à votre position.</li>
+            <li>Pour calculer un point de prévision (à 7 km) et obtenir les données météo correspondantes.</li>
+            <li>Pour obtenir le profil de dénivelé passé et à venir.</li>
+            <li>Pour permettre au widget de l'écran d'accueil de se mettre à jour et d'afficher des informations pertinentes, même lorsque l'application est fermée.</li>
+        </ul>
+    </li>
+    <li><strong>Clé d'API OpenWeatherMap :</strong>
+        <ul>
+            <li>Cette clé est utilisée <strong>uniquement</strong> pour authentifier les requêtes envoyées au service OpenWeatherMap.</li>
+            <li>Elle est stockée de manière sécurisée <strong>uniquement sur votre appareil</strong> (via les <code>SharedPreferences</code> d'Android). Elle n'est jamais envoyée, partagée ou stockée sur nos serveurs, car nous n'en avons pas.</li>
+        </ul>
+    </li>
+</ul>
+
+<h3>3. Partage des données et Services Tiers</h3>
+<p>Nous ne vendons, n'échangeons, ni ne transférons vos informations personnelles à des tiers. Les seules données partagées le sont avec les services externes suivants, qui sont indispensables au fonctionnement de CycloWeather :</p>
+<ul>
+    <li><strong>OpenWeatherMap :</strong> Vos coordonnées GPS et votre clé d'API leur sont envoyées pour récupérer les données météorologiques. Vous pouvez consulter leur politique de confidentialité ici : <a href="https://openweather.co.uk/privacy-policy">https://openweather.co.uk/privacy-policy</a></li>
+    <li><strong>Open-Elevation :</strong> Vos coordonnées GPS leur sont envoyées pour obtenir les données d'altitude (dénivelé). Ce service est un projet open-source. Vous pouvez trouver plus d'informations ici : <a href="https://open-elevation.com/">https://open-elevation.com/</a></li>
+</ul>
+<p>Nous ne sommes pas responsables des pratiques de confidentialité de ces services tiers.</p>
+
+<h3>4. Permissions Requises</h3>
+<p>CycloWeather demande les permissions suivantes pour fonctionner :</p>
+<ul>
+    <li><code>INTERNET</code> : Nécessaire pour communiquer avec les services météo et de dénivelé.</li>
+    <li><code>ACCESS_FINE_LOCATION</code> et <code>ACCESS_COARSE_LOCATION</code> : Pour obtenir votre position GPS et fournir des données météo pertinentes.</li>
+    <li><code>ACCESS_BACKGROUND_LOCATION</code> : Requis pour faire fonctionner le widget, qui a besoin de rafraîchir les données périodiquement.</li>
+</ul>
+
+<h3>5. Sécurité des données</h3>
+<p>La sécurité de vos données est importante pour nous. Votre clé d'API est stockée localement sur votre appareil et n'est accessible que par l'application. Aucune donnée personnelle ou de localisation n'est stockée à long terme en dehors du cache temporaire de l'application.</p>
+
+<h3>6. Modifications de cette politique de confidentialité</h3>
+<p>Nous pouvons mettre à jour cette politique de confidentialité de temps à autre. Nous vous informerons de tout changement en publiant la nouvelle politique sur cette page. Il est conseillé de consulter cette page périodiquement pour tout changement.</p>
+
+<h3>7. Nous Contacter</h3>
+<p>Si vous avez des questions concernant cette politique de confidentialité, vous pouvez nous contacter à l'adresse suivante :</p>
+<p><strong>[perrin.p@gmail.com]</strong></p>
+
+</body>
+</html>
